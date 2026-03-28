@@ -607,9 +607,12 @@
                 <div class="week-calendar__cell"></div>
                 <div class="week-calendar__cell"></div>
                  <li class="event-list__item">
-                            <button class="event">
+                            <button class="event event-dynamic">
                                 <span class="event__color"></span>
-                                <span class="event__title">event2</span>
+                                <span class="event__title">My second event</span>
+                                <span class="event__time">
+                                    <time datetime="03:00">03:00</time> - <time datetime="6:00">6:00</time>
+                                </span>
                             </button>
                         </li>
             </div>
@@ -897,8 +900,62 @@
 </div>        </div>
 
     </main>
-
-    <footer class="footer">
+    <form class="add-event-form">
+    <div class="form-header">
+        <h2 class="form-title">Create event</h2>
+        <button class="close-form" type="button"><i class="fa-solid fa-xmark close-icon"></i></button>
+    </div>
+    <div class="form-content">
+        <div class="form-fields">
+            <div class="form-field">
+                <label for="title" class="form__label">Title</label>
+                <input class="input" type="text" id="event-form-title" placeholder="Add event title">
+            </div>
+            <div class="form-field">
+                <label for="date" class="form__label">Title</label>
+                <input class="input" type="date" id="date">
+            </div>
+            <div class="form-field time-field">
+                <div class="start-time-field"> 
+                    <label for="start-time" class="form__label">Start time</label>
+                    <select class="time-select" name="start-select" id="start-select">
+                    </select>
+                </div>
+                <div class="end-time-field"> 
+                    <label for="end-time" class="form__label">End time</label>
+                    <select class="time-select" name="end-select" id="end-select">
+                    </select>
+                </div>
+            </div>
+            <div class="form-field">
+                <label for="select-color" class="select-color">Pick a color</label>
+                <select name="color-select" id="color-select">
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                </select>
+            </div>
+            <div class="form-field">
+                <label for="select-icon" class="select-icon">Pick sport icon</label>
+                <select name="icon-select" id="icon-select">
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                    <option value="blue"><div class="color-visualisation">Blue</div></option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div class="form-footer">
+        <div class="form-actions">
+            <button class="cancel-btn">Cancel</button>
+            <button class="save-btn">Save</button>
+        </div>
+    </div>
+</form>    <footer class="footer">
     <div class="credits">
         <p class="credits-title">Credits:</p>
         <p class="credits-line">Favicon designed by <a href="www.freepik.com">Freepik</a></p>
