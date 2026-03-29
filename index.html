@@ -25,17 +25,17 @@
             <li class="nav-link about-link"><a href="index.html#about">Add event</a></li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-btn">Today</button>
+            <button class="nav-btn today-btn">Today</button>
             <div class="nav-arrows">
-                <button class="nav-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="nav-arrow previous-btn"><i class="fa-solid fa-chevron-left"></i></button>
                 <div class="nav-month">
-                    <p>March 2026</p>
+                    <p class="nav-date">March 2026</p>
                 </div>
-                <button class="nav-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+                <button class="nav-arrow forward-btn"><i class="fa-solid fa-chevron-right"></i></button>
             </div>
             <div class="view-selector">
                 <select class="view-select" name="view-select" id="view-select">
-                    <option value="Day">Day</option>
+                    <!-- <option value="Day">Day</option> -->
                     <option value="Week">Week</option>
                     <option value="Month" selected>Month</option>
                 </select>
@@ -61,13 +61,13 @@
         <li class="nav-link about-link"><a href="index.html#about">Add event</a></li>
     </ul>
     <div class="nav-controls">
-        <button class="nav-btn"><i class="fa-regular fa-calendar"></i></button>
+        <button class="nav-btn today-btn"><i class="fa-regular fa-calendar"></i></button>
         <div class="nav-arrows">
-            <button class="nav-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="nav-arrow previous-btn"><i class="fa-solid fa-chevron-left"></i></button>
             <div class="nav-month">
-                <p>March 2026</p>
+                <p class="nav-date">March 2026</p>
             </div>
-            <button class="nav-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+            <button class="nav-arrow forward-btn"><i class="fa-solid fa-chevron-right"></i></button>
         </div>
     </div>
 
@@ -92,418 +92,18 @@
         <li class="month-calendar__day-of-the-week">Sunday</li>
     </ul>
     <div class="month-calendar__day-list-wrapper">
-        <ul class="month-calendar__day-list">
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">23</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list">
-                        <li class="event-list__item">
-                            <button class="event">
-                                <span class="event__color"></span>
-                                <span class="event__title">event1gfdnhbdgnghjn</span>
-                            </button>
-                        </li>
-                        <li class="event-list__item">
-                            <button class="event">
-                                <span class="event__color"></span>
-                                <span class="event__title">event2</span>
-                            </button>
-                        </li>
-                    </ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">24</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list"></ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">25</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list"></ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">26</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list"></ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">27</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list"></ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">28</button>
-                <div class="month-calendar__event-list-wrapper">
-                    <ul class="event-list"></ul>
-                </div>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    1
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    2
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    3
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    4
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    5
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    6
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    7
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    8
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    9
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    10
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    11
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    12
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    13
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    14
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    15
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    16
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    17
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    18
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    19
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    20
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    21
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    22
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    23
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    24
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    25
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    26
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    27
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    28
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    29
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    30
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    31
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    1
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    2
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    3
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    4
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-            <li class="month-calendar__day">
-                <button class="month-calendar__day-label">
-                    5
-                    <div class="month-calendar__event-list-wrapper">
-                        <ul class="event-list"></ul>
-                    </div>
-                </button>
-            </li>
-        </ul>
+        <div class="month-calendar__day-list">
+        </div>
     </div>
 </div>            <div class="week-calendar inactive">
     <ul class="week-calendar__day-of-the-week-list">
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Monday</span>
-                <span class="week-calendar__day-of-the-week-number">23</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Tuesday</span>
-                <span class="week-calendar__day-of-the-week-number">24</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Wednesday</span>
-                <span class="week-calendar__day-of-the-week-number">25</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Thursday</span>
-                <span class="week-calendar__day-of-the-week-number">26</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Friday</span>
-                <span class="week-calendar__day-of-the-week-number">27</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Saturday</span>
-                <span class="week-calendar__day-of-the-week-number">28</span>
-            </button>
-        </li>
-        <li class="week-calendar__day-of-the-week">
-            <button class="week-calendar__day-of-the-week-button">
-                <span class="week-calendar__day-of-the-week-day">Sunday</span>
-                <span class="week-calendar__day-of-the-week-number">1</span>
-            </button>
-        </li>
-    </ul>
-    <ul class="week-calendar__all-day-list">
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list">
-                <li class="event-list__item"><button class="event">
-                        <span class="event__color"></span>
-                        <span class="event__title">event1gfdnhbdgnghjn</span>
-                    </button>
-            </ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
-        <li class="week-calendar__all-day-list-item">
-            <ul class="event-list"></ul>
-        </li>
+        <li class="month-calendar__day-of-the-week">Monday</li>
+        <li class="month-calendar__day-of-the-week">Tuesday</li>
+        <li class="month-calendar__day-of-the-week">Wednesday</li>
+        <li class="month-calendar__day-of-the-week">Thursday</li>
+        <li class="month-calendar__day-of-the-week">Friday</li>
+        <li class="month-calendar__day-of-the-week">Saturday</li>
+        <li class="month-calendar__day-of-the-week">Sunday</li>
     </ul>
     <div class="week-calendar__content">
         <div class="week-calendar__content-inner">
@@ -581,200 +181,10 @@
                     <time datetime="23:00" class="week-calendar__time">23:00</time>
                 </li>
             </ul>
-            <div class="week-calendar__columns"><div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                 <li class="event-list__item">
-                            <button class="event event-dynamic">
-                                <span class="event__color"></span>
-                                <span class="event__title">My second event</span>
-                                <span class="event__time">
-                                    <time datetime="03:00">03:00</time> - <time datetime="6:00">6:00</time>
-                                </span>
-                            </button>
-                        </li>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div>
-            <div class="week-calendar__column">
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-                <div class="week-calendar__cell"></div>
-            </div></div>
+            <div class="week-calendar__day-list"></div>
         </div>
     </div>
-</div>            <div class="day-calendar inactive">
+</div>            <!-- <div class="day-calendar inactive">
     <ul class="day-calendar__day-of-the-week-list">
         <li class="day-calendar__day-of-the-week">
             <button class="day-calendar__day-of-the-week-button">
@@ -897,7 +307,7 @@
             </div></div>
         </div>
     </div>
-</div>        </div>
+</div> -->        </div>
 
     </main>
     <form class="add-event-form">
@@ -951,8 +361,9 @@
     </div>
     <div class="form-footer">
         <div class="form-actions">
-            <button class="cancel-btn">Cancel</button>
-            <button class="save-btn">Save</button>
+            <button class="cancel-btn" type="button">Cancel</button>
+            <button class="save-btn" type="submit">Save</button>
+            <button type="button" class="delete-btn inactive">Delete Event</button>
         </div>
     </div>
 </form>    <footer class="footer">
