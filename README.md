@@ -4,7 +4,7 @@ A calendar that helps with tracking sport events. This exercise is a coding chal
 
 Fully functional calendar with local storage. You can add events by either clicking add button, or simply press free slot anywhere in the calendar. To edit or remove the event press it and form will pop up. 
 
-##The stack: 
+## The stack: 
 - **HTML5**
 - **SCSS**
 - **JavaScript**
