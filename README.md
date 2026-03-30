@@ -19,7 +19,7 @@ To open locally, make sure Node.js is installed [Node.js](https://nodejs.org/).
     ```bash
     git clone [https://github.com/d-pszczola/sports-calendar.git](https://github.com/d-pszczola/sports-calendar.git)
 
-2. **Instal dependencies**
+2. **Install dependencies**
     npm install
 
 3. **Project uses Gulp. To compile .kit and .scss files, and open live view:**
