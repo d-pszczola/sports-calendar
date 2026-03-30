@@ -1,0 +1,77 @@
+<form class="add-event-form">
+    <div class="form-header">
+        <button type="button" class="delete-btn inactive"><i class="fa-solid fa-trash-can"></i></button>
+        <button class="close-form" type="button"><i class="fa-solid fa-xmark close-icon"></i></button>
+    </div>
+    <div class="form-content">
+        <div class="form-fields">
+            <div class="form-field">
+                <label for="event-form-title" class="form__label"></label>
+                <input class="input" type="text" id="event-form-title" placeholder="Add event title">
+            </div>
+            <div class="form-field">
+                <label for="date" class="form__label"><i class="fa-solid fa-calendar-day"></i></label>
+                <input class="input" type="date" id="date">
+            </div>
+            <div class="form-field time-field">
+                <div class="start-time-field">
+                    <label for="start-select" class="form__label"> <i class="fa-solid fa-clock"></i></label>
+                    <select class="time-select" name="start-select" id="start-select">
+                    </select>
+                </div>
+                <div class="time-divider">-</div>
+                <div class="end-time-field">
+                    <label for="end-select" class="form__label"></label>
+                    <select class="time-select" name="end-select" id="end-select">
+                    </select>
+                </div>
+            </div>
+            <div class="form-field">
+                <label for="color-select" class="select-color">
+                    <div class="color-choice"></div>
+                </label>
+                <select name="color-select" id="color-select" required>
+                    <option value="" disabled selected hidden>Choose a color</option>
+                    <option value="#756cfa">
+                        <div class="color-visualisation purple">Purple</div>
+                    </option>
+                    <option value="#0881fd">
+                        <div class="color-visualisation blue">Blue</div>
+                    </option>
+                    <option value="#04a38a">
+                        <div class="color-visualisation green">Green</div>
+                    </option>
+                    <option value="#fd9000">
+                        <div class="color-visualisation orange">Orange</div>
+                    </option>
+                    <option value="#ea034c">
+                        <div class="color-visualisation pink">Pink</div>
+                    </option>
+                </select>
+            </div>
+            <div class="form-field teams-field">
+                <div class="team-one-field">
+                    <label for="team-one-name" class="form__label"><i class="fa-solid fa-people-group"></i></label>
+                    <input class="team-one-name" name="team-one-name" id="team-one-name">
+                    </input>
+                </div>
+                <div class="vs">vs</div>
+                <div class="team-two-field">
+                    <label for="team-two-name" class="form__label"></label>
+                    <input class="team-two-name" name="team-two-name" id="team-two-name">
+                    </input>
+                </div>
+            </div>
+            <div class="form-field event-note">
+                <label for="event-note-textarea"><i class="fa-solid fa-note-sticky"></i></label>
+                <textarea name="event-note-textarea" id="event-note-textarea"
+                    placeholder="Type in any details."></textarea>
+            </div>
+        </div>
+    </div>
+    <div class="form-footer">
+        <div class="form-actions">
+            <button class="save-btn" type="submit">Save</button>
+        </div>
+    </div>
+</form>

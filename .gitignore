@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+dist/
+add-event-form.html
+day-calendar.html
+footer.html
+gulpfile.js
+month-calendar.html
+nav.html
+week-calendar.html
