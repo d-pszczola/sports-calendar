@@ -1,4 +1,4 @@
-# sports-calendar
+sports-calendar
 
 Calendar that helps with tracking sport events. This exercise is a coding challenge for Sportradar Coding Academy (FE).
 
@@ -11,7 +11,7 @@ Fully functional calendar with local storage. You can add events by either click
 -**Git**
 
 
-##🛠️ Installing and running the project
+🛠️ Installing and running the project
 
 To open locally, make sure Node.js is installed [Node.js](https://nodejs.org/).
 
